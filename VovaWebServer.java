@@ -155,7 +155,7 @@ public class VovaWebServer {
                 "<a href='/setcos?user="+enc(u)+"&uid="+id+"&col="+enc(ac)+"&cos=katana' class='cfg-b'>Katana</a>" +
                 "<a href='/setcos?user="+enc(u)+"&uid="+id+"&col="+enc(ac)+"&cos=none' class='cfg-b'>Off</a></div>" +
                 "<div class='kv'><div><span>HWID</span><b class='ok'>BOUND</b></div><div><span>License</span><b class='ok'>LIFETIME</b></div><div><span>Build</span><b>v5.1</b></div></div>" +
-                "<a href='/download' onclick=\"toast('Downloading VovaLauncher 5.1...')\" class='btn' style='background:"+ac+"'>Download VovaLauncher 5.1 (.bat)</a><div class='cfgs'><a href='/zip?v=1.21.11' onclick=\"toast('Downloading 1.21.11 ZIP...')\" class='cfg-b'>Mod 1.21.11 (.ZIP)</a><a href='/zip?v=1.21.4' onclick=\"toast('Downloading 1.21.4 ZIP...')\" class='cfg-b'>Mod 1.21.4 (.ZIP)</a></div></div>" +
+                "<a href='https://github.com/zxcqwert033-svg/vovavisuals-site' target='_blank' class='btn' style='background:"+ac+"'>Скачать с GitHub</a></div>" +
                 "<div class='card'><h3>Pro Configs & Servers</h3><p class='sub'>One-click ready configs for 1.21.11:</p>" +
                 "<div class='cfgs'><a href='/cfg?type=spooky' onclick=\"toast('SpookyTime config saved!')\" class='cfg-b'>SpookyTime</a><a href='/cfg?type=funtime' onclick=\"toast('FunTime config saved!')\" class='cfg-b'>FunTime</a><a href='/cfg?type=fps' onclick=\"toast('FPS Boost config saved!')\" class='cfg-b'>FPS Boost</a></div>" +
                 "<div class='srv-row'><div onclick=\"cp('mc.spookytime.net')\" class='srv'><b>SPOOKYTIME</b><span>mc.spookytime.net</span></div><div onclick=\"cp('play.funtime.su')\" class='srv'><b>FUNTIME</b><span>play.funtime.su</span></div></div>" +
