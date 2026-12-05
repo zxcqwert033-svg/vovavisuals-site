@@ -1,0 +1,4 @@
+foquzo:1234:1
+zoloto:1234:2
+Foquzo:lecaca:3
+Admin:12345sert:4:#8A2BE2:2:cape
